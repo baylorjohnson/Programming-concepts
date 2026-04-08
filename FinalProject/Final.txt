@@ -1,0 +1,31 @@
+TITLE: Baylor Johnson, CSCI 200 section C, Jack Black.
+
+PROBLEM DESCRIPTION: This is the one-paragraph description of your project (from the Problem Proposal) with any
+necessary changes or updates.
+
+PROGRAM DOCUMENTATION: I will be creating a program that picks random “cards” (elements) from a stack array of size [52] and gives 
+two of them to the player initially. The player will then select if they want another one. The computer will then give itself two 
+cards. If its total value is less than 16, it must take another card. When a player wants to or is forced to quit, the player’s name 
+and the total money earned by the player will be output via ofstream. The players and their total money will be stored via linked list.
+
+LIST DATA STRUCTURE: I used a linked list for my list. This was done because there is an unknown number of players initially and i 
+needed to be able to remove players relatively easily.
+
+TESTS: List at least FIVE test cases that your program handles smoothly. Do not assume you have a smart user. For example, if the 
+user enters the number of inputs that exist, then your program should not fail if the user enters -1. These tests should show that 
+your program works properly. Given some input, the proper output is computed. Your program handles edge cases. etc. This should apply 
+at a micro level of individual program steps - not at the macro level for the entire program. We want to be testing that the individual 
+smaller pieces work as intended.
+
+1 1 2 2 user1
+2 1 1 2 2 1 2 user1 1 2 2 user2
+3 1 1 1 2 2 2 2 user1 2 user2 2 user3
+1 101 100 1 1 1
+6 0 1 1 2 2 user1
+
+REFLECTIONS: Include at least a one-paragraph description of what you learned from this project. It might help to think about what 
+problems you encountered, and what you would do differently if you had to do another project.
+
+The main lesson that I learned is that it is crucial to test your code as you go; especially on large projects. Most of the
+problems that occured while I began testing the code were much worse because they snowballed from early on. I also greatly 
+increased my understanding of pointers and how they work.
